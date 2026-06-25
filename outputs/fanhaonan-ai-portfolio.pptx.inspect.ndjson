@@ -1,0 +1,239 @@
+{"kind":"deck","id":"pr/jiet5f","name":"Deck"}
+{"kind":"layout","layoutId":"0e5b21e6-2b3b-4fcf-bbb8-5ce002654dab","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"ad01f3ae-2cba-4b1f-b37e-d4f4f8e6512a","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/cb4e73","slide":1,"title":"FAN HAONAN PORTFOLIO","textShapes":5}
+{"kind":"shape","id":"sh/i5sneloj","slide":1,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/pwb2hwfy","slide":1,"bbox":[0,628,1280,92]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":1,"text":"FAN HAONAN PORTFOLIO","textPreview":"FAN HAONAN PORTFOLIO","textChars":20,"textLines":1,"bbox":[64,660,330,20]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":1,"text":"VISUAL / AI / BRAND DESIGNER","textPreview":"VISUAL / AI / BRAND DESIGNER","textChars":28,"textLines":1,"bbox":[900,660,310,20]}
+{"kind":"shape","id":"sh/p4r65wju","slide":1,"bbox":[0,0,1280,720]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":1,"text":"范昊南 / VISUAL DESIGNER / AI DESIGNER / BRAND DESIGNER","textPreview":"范昊南 / VISUAL DESIGNER / AI DESIGNER / BRAND DESIGNER","textChars":52,"textLines":1,"bbox":[64,248,480,26]}
+{"kind":"textbox","id":"sh/72x4nap4","slide":1,"text":"用 AI 编辑模型重构视觉，用品牌设计完成商业表达。","textPreview":"用 AI 编辑模型重构视觉，用品牌设计完成商业表达。","textChars":26,"textLines":1,"bbox":[64,292,840,150]}
+{"kind":"textbox","id":"sh/ih4byhgn","slide":1,"text":"AI Image Editing   |   Brand Campaign   |   Video Visual","textPreview":"AI Image Editing   |   Brand Campaign   |   Video Visual","textChars":56,"textLines":1,"bbox":[64,474,640,32]}
+{"kind":"image","id":"im/vahoza1g","slide":1,"name":"","alt":"cover_lipstick","bbox":[600,0,680,720]}
+{"kind":"notes","id":"nt/cb4e73","slide":1,"text":""}
+{"kind":"slide","id":"sl/px7e85","slide":2,"title":"FAN HAONAN PORTFOLIO","textShapes":13}
+{"kind":"shape","id":"sh/r65wjudg","slide":2,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/gr2p8nqx","slide":2,"bbox":[0,628,1280,92]}
+{"kind":"textbox","id":"sh/9cvixcze","slide":2,"text":"FAN HAONAN PORTFOLIO","textPreview":"FAN HAONAN PORTFOLIO","textChars":20,"textLines":1,"bbox":[64,660,330,20]}
+{"kind":"textbox","id":"sh/yxobm58z","slide":2,"text":"VISUAL / AI / BRAND DESIGNER","textPreview":"VISUAL / AI / BRAND DESIGNER","textChars":28,"textLines":1,"bbox":[900,660,310,20]}
+{"kind":"textbox","id":"sh/g3ex0nux","slide":2,"text":"PROFILE","textPreview":"PROFILE","textChars":7,"textLines":1,"bbox":[430,96,480,26]}
+{"kind":"textbox","id":"sh/5o7qpg3e","slide":2,"text":"视觉设计师，也在用 AI 编辑模型拓展商业视觉的生产边界。","textPreview":"视觉设计师，也在用 AI 编辑模型拓展商业视觉的生产边界。","textChars":29,"textLines":1,"bbox":[430,132,560,150]}
+{"kind":"textbox","id":"sh/y1kre1w7","slide":2,"text":"作品包含科技产品、电商详情页、品牌活动视觉、人物与场景编辑、AI 背景生成和影视动态增强。关注的不只是生成一张图，而是把扩图、替换、重绘、修复和品牌风格控制接入真实设计流程。","textPreview":"作品包含科技产品、电商详情页、品牌活动视觉、人物与场景编辑、AI 背景生成和影视动态增强。关注的不只是生成一张图，而是把扩图、替换、重绘、修复和品牌风格控制接入真实设计流程。","textChars":87,"textLines":1,"bbox":[430,320,575,130]}
+{"kind":"shape","id":"sh/rmhk3q5o","slide":2,"bbox":[1032,96,184,88]}
+{"kind":"textbox","id":"sh/fa9w3m94","slide":2,"text":"30+","textPreview":"30+","textChars":3,"textLines":1,"bbox":[1052,110,140,34]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":2,"text":"视觉与 AI 编辑作品","textPreview":"视觉与 AI 编辑作品","textChars":11,"textLines":1,"bbox":[1052,150,140,22]}
+{"kind":"shape","id":"sh/xczed8v6","slide":2,"bbox":[1032,212,184,88]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":2,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[1052,226,140,34]}
+{"kind":"textbox","id":"sh/fyxobm58","slide":2,"text":"AI 编辑模型能力","textPreview":"AI 编辑模型能力","textChars":9,"textLines":1,"bbox":[1052,266,140,22]}
+{"kind":"shape","id":"sh/qd4vmtwr","slide":2,"bbox":[1032,328,184,88]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":2,"text":"AIGC","textPreview":"AIGC","textChars":4,"textLines":1,"bbox":[1052,342,140,34]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":2,"text":"创意生产流程","textPreview":"创意生产流程","textChars":6,"textLines":1,"bbox":[1052,382,140,22]}
+{"kind":"shape","id":"sh/fmlkjm1c","slide":2,"bbox":[1032,444,184,88]}
+{"kind":"textbox","id":"sh/q1orytsv","slide":2,"text":"Video","textPreview":"Video","textChars":5,"textLines":1,"bbox":[1052,458,140,34]}
+{"kind":"textbox","id":"sh/y1kre1w7","slide":2,"text":"影视动态素材","textPreview":"影视动态素材","textChars":6,"textLines":1,"bbox":[1052,498,140,22]}
+{"kind":"image","id":"im/6tovahoz","slide":2,"name":"","alt":"profile","bbox":[64,92,306,496]}
+{"kind":"notes","id":"nt/px7e85","slide":2,"text":""}
+{"kind":"slide","id":"sl/z1jg9e","slide":3,"title":"FAN HAONAN PORTFOLIO","textShapes":7}
+{"kind":"shape","id":"sh/y1kre1w7","slide":3,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/9s36hcrm","slide":3,"bbox":[0,628,1280,92]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":3,"text":"FAN HAONAN PORTFOLIO","textPreview":"FAN HAONAN PORTFOLIO","textChars":20,"textLines":1,"bbox":[64,660,330,20]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":3,"text":"VISUAL / AI / BRAND DESIGNER","textPreview":"VISUAL / AI / BRAND DESIGNER","textChars":28,"textLines":1,"bbox":[900,660,310,20]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":3,"text":"SELECTED PROJECTS","textPreview":"SELECTED PROJECTS","textChars":17,"textLines":1,"bbox":[64,58,480,26]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":3,"text":"精选项目","textPreview":"精选项目","textChars":4,"textLines":1,"bbox":[64,92,360,64]}
+{"kind":"textbox","id":"sh/gfmlkjm1","slide":3,"text":"从品牌主视觉到详情页信息设计，展示对商业画面、产品卖点和高密度视觉层级的控制。","textPreview":"从品牌主视觉到详情页信息设计，展示对商业画面、产品卖点和高密度视觉层级的控制。","textChars":39,"textLines":1,"bbox":[500,106,600,50]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":3,"text":"HyperX 游戏本视觉战役","textPreview":"HyperX 游戏本视觉战役","textChars":14,"textLines":1,"bbox":[88,500,360,40]}
+{"kind":"textbox","id":"sh/9s36hcrm","slide":3,"text":"L'Oreal Men Expert 品牌内容","textPreview":"L'Oreal Men Expert 品牌内容","textChars":23,"textLines":1,"bbox":[680,500,410,40]}
+{"kind":"image","id":"im/u54zidon","slide":3,"name":"","alt":"work_hyperx","bbox":[64,196,560,352]}
+{"kind":"image","id":"im/nqxs72x4","slide":3,"name":"","alt":"work_loreal","bbox":[656,196,560,352]}
+{"kind":"notes","id":"nt/z1jg9e","slide":3,"text":""}
+{"kind":"slide","id":"sl/1stvwy","slide":4,"title":"FAN HAONAN PORTFOLIO","textShapes":5}
+{"kind":"shape","id":"sh/gbq1oryt","slide":4,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/nuxc3ylc","slide":4,"bbox":[0,628,1280,92]}
+{"kind":"textbox","id":"sh/y90je9cv","slide":4,"text":"FAN HAONAN PORTFOLIO","textPreview":"FAN HAONAN PORTFOLIO","textChars":20,"textLines":1,"bbox":[64,660,330,20]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":4,"text":"VISUAL / AI / BRAND DESIGNER","textPreview":"VISUAL / AI / BRAND DESIGNER","textChars":28,"textLines":1,"bbox":[900,660,310,20]}
+{"kind":"textbox","id":"sh/gn29gr2p","slide":4,"text":"POSTER","textPreview":"POSTER","textChars":6,"textLines":1,"bbox":[64,58,480,26]}
+{"kind":"textbox","id":"sh/n29gr2p8","slide":4,"text":"海报作品","textPreview":"海报作品","textChars":4,"textLines":1,"bbox":[64,92,360,64]}
+{"kind":"textbox","id":"sh/yhgn29gr","slide":4,"text":"电商活动、节日营销和品牌视觉海报，强调第一眼吸引力、主题氛围和商业转化信息。","textPreview":"电商活动、节日营销和品牌视觉海报，强调第一眼吸引力、主题氛围和商业转化信息。","textChars":38,"textLines":1,"bbox":[500,106,620,50]}
+{"kind":"shape","id":"sh/5kb6xkf6","slide":4,"bbox":[64,188,274.5,420]}
+{"kind":"shape","id":"sh/2hwfyxob","slide":4,"bbox":[356.5,188,274.5,420]}
+{"kind":"shape","id":"sh/kjm1cfa9","slide":4,"bbox":[649,188,274.5,420]}
+{"kind":"shape","id":"sh/2p8nqxs7","slide":4,"bbox":[941.5,188,274.5,420]}
+{"kind":"image","id":"im/1032lszq","slide":4,"name":"","alt":"poster_snack","bbox":[64,188,274.5,420]}
+{"kind":"image","id":"im/87ed8bat","slide":4,"name":"","alt":"poster_gift","bbox":[356.5,188,274.5,420]}
+{"kind":"image","id":"im/q1orytsv","slide":4,"name":"","alt":"poster_toast","bbox":[649,188,274.5,420]}
+{"kind":"image","id":"im/8z25kb6x","slide":4,"name":"","alt":"poster_home","bbox":[941.5,188,274.5,420]}
+{"kind":"notes","id":"nt/1stvwy","slide":4,"text":""}
+{"kind":"slide","id":"sl/zlzy3c","slide":5,"title":"FAN HAONAN PORTFOLIO","textShapes":5}
+{"kind":"shape","id":"sh/54zidony","slide":5,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/udg7adsj","slide":5,"bbox":[0,628,1280,92]}
+{"kind":"textbox","id":"sh/nyd0z610","slide":5,"text":"FAN HAONAN PORTFOLIO","textPreview":"FAN HAONAN PORTFOLIO","textChars":20,"textLines":1,"bbox":[64,660,330,20]}
+{"kind":"textbox","id":"sh/cvixczed","slide":5,"text":"VISUAL / AI / BRAND DESIGNER","textPreview":"VISUAL / AI / BRAND DESIGNER","textChars":28,"textLines":1,"bbox":[900,660,310,20]}
+{"kind":"textbox","id":"sh/5gbq1ory","slide":5,"text":"LIFESTYLE","textPreview":"LIFESTYLE","textChars":9,"textLines":1,"bbox":[64,58,480,26]}
+{"kind":"textbox","id":"sh/upwb2hwf","slide":5,"text":"商品种草海报","textPreview":"商品种草海报","textChars":6,"textLines":1,"bbox":[64,92,420,64]}
+{"kind":"textbox","id":"sh/nap4r65w","slide":5,"text":"面向抖音电商和生活方式消费场景，突出产品质感、柔性氛围、卖点图标和一眼可读的种草文案。","textPreview":"面向抖音电商和生活方式消费场景，突出产品质感、柔性氛围、卖点图标和一眼可读的种草文案。","textChars":43,"textLines":1,"bbox":[500,106,650,50]}
+{"kind":"shape","id":"sh/c7u54zid","slide":5,"bbox":[64,188,274.5,420]}
+{"kind":"shape","id":"sh/l0rqd4vm","slide":5,"bbox":[356.5,188,274.5,420]}
+{"kind":"shape","id":"sh/7u54zido","slide":5,"bbox":[649,188,274.5,420]}
+{"kind":"shape","id":"sh/lc7u54zi","slide":5,"bbox":[941.5,188,274.5,420]}
+{"kind":"image","id":"im/8jqh0fep","slide":5,"name":"","alt":"life_shoes","bbox":[64,188,274.5,420]}
+{"kind":"image","id":"im/bat47y1k","slide":5,"name":"","alt":"life_dress","bbox":[356.5,188,274.5,420]}
+{"kind":"image","id":"im/tgfmlkjm","slide":5,"name":"","alt":"life_necklace","bbox":[649,188,274.5,420]}
+{"kind":"image","id":"im/bm58z25k","slide":5,"name":"","alt":"life_bag","bbox":[941.5,188,274.5,420]}
+{"kind":"notes","id":"nt/zlzy3c","slide":5,"text":""}
+{"kind":"slide","id":"sl/cye2ul","slide":6,"title":"FAN HAONAN PORTFOLIO","textShapes":5}
+{"kind":"shape","id":"sh/o7qpg3ex","slide":6,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/vmtwra5g","slide":6,"bbox":[0,628,1280,92]}
+{"kind":"textbox","id":"sh/61032lsz","slide":6,"text":"FAN HAONAN PORTFOLIO","textPreview":"FAN HAONAN PORTFOLIO","textChars":20,"textLines":1,"bbox":[64,660,330,20]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":6,"text":"VISUAL / AI / BRAND DESIGNER","textPreview":"VISUAL / AI / BRAND DESIGNER","textChars":28,"textLines":1,"bbox":[900,660,310,20]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":6,"text":"PORTRAIT","textPreview":"PORTRAIT","textChars":8,"textLines":1,"bbox":[64,58,480,26]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":6,"text":"真人影像","textPreview":"真人影像","textChars":4,"textLines":1,"bbox":[64,92,360,64]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":6,"text":"以真实人物质感为核心，控制光影、妆造、材质与情绪，让 AI 人像更接近商业摄影表达。","textPreview":"以真实人物质感为核心，控制光影、妆造、材质与情绪，让 AI 人像更接近商业摄影表达。","textChars":42,"textLines":1,"bbox":[500,106,650,50]}
+{"kind":"shape","id":"sh/d8v6psfi","slide":6,"bbox":[64,188,274.5,420]}
+{"kind":"shape","id":"sh/epkzupwb","slide":6,"bbox":[356.5,188,274.5,420]}
+{"kind":"shape","id":"sh/wval87ed","slide":6,"bbox":[649,188,274.5,420]}
+{"kind":"shape","id":"sh/e1w7mp0b","slide":6,"bbox":[941.5,188,274.5,420]}
+{"kind":"image","id":"im/hgn29gr2","slide":6,"name":"","alt":"portrait_light","bbox":[64,188,274.5,420]}
+{"kind":"image","id":"im/4vmtwra5","slide":6,"name":"","alt":"portrait_neon","bbox":[356.5,188,274.5,420]}
+{"kind":"image","id":"im/mp0bi9s3","slide":6,"name":"","alt":"portrait_color","bbox":[649,188,274.5,420]}
+{"kind":"image","id":"im/47y1kre1","slide":6,"name":"","alt":"portrait_fashion","bbox":[941.5,188,274.5,420]}
+{"kind":"notes","id":"nt/cye2ul","slide":6,"text":""}
+{"kind":"slide","id":"sl/1lr6nk","slide":7,"title":"FAN HAONAN PORTFOLIO","textShapes":5}
+{"kind":"shape","id":"sh/ovahoza1","slide":7,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/vahoza1g","slide":7,"bbox":[0,628,1280,92]}
+{"kind":"textbox","id":"sh/6tovahoz","slide":7,"text":"FAN HAONAN PORTFOLIO","textPreview":"FAN HAONAN PORTFOLIO","textChars":20,"textLines":1,"bbox":[64,660,330,20]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":7,"text":"VISUAL / AI / BRAND DESIGNER","textPreview":"VISUAL / AI / BRAND DESIGNER","textChars":28,"textLines":1,"bbox":[900,660,310,20]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":7,"text":"ANIME","textPreview":"ANIME","textChars":5,"textLines":1,"bbox":[64,58,480,26]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":7,"text":"动漫插画","textPreview":"动漫插画","textChars":4,"textLines":1,"bbox":[64,92,360,64]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":7,"text":"偏向高饱和视觉、镜面反射和角色特写，适合潮流内容、音乐视觉和年轻化活动氛围。","textPreview":"偏向高饱和视觉、镜面反射和角色特写，适合潮流内容、音乐视觉和年轻化活动氛围。","textChars":38,"textLines":1,"bbox":[500,106,620,50]}
+{"kind":"shape","id":"sh/d4vmtwra","slide":7,"bbox":[64,188,274.5,420]}
+{"kind":"shape","id":"sh/2x4nap4r","slide":7,"bbox":[356.5,188,274.5,420]}
+{"kind":"shape","id":"sh/k3q5o7qp","slide":7,"bbox":[649,188,274.5,420]}
+{"kind":"shape","id":"sh/6psfil0r","slide":7,"bbox":[941.5,188,274.5,420]}
+{"kind":"image","id":"im/9s36hcrm","slide":7,"name":"","alt":"anime_1","bbox":[64,188,274.5,420]}
+{"kind":"image","id":"im/onyd0z61","slide":7,"name":"","alt":"anime_2","bbox":[356.5,188,274.5,420]}
+{"kind":"image","id":"im/6hcrmhk3","slide":7,"name":"","alt":"anime_3","bbox":[649,188,274.5,420]}
+{"kind":"image","id":"im/ovahoza1","slide":7,"name":"","alt":"anime_4","bbox":[941.5,188,274.5,420]}
+{"kind":"notes","id":"nt/1lr6nk","slide":7,"text":""}
+{"kind":"slide","id":"sl/3pqyeu","slide":8,"title":"FAN HAONAN PORTFOLIO","textShapes":17}
+{"kind":"shape","id":"sh/rmhk3q5o","slide":8,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/g7adsji5","slide":8,"bbox":[0,628,1280,92]}
+{"kind":"textbox","id":"sh/9s36hcrm","slide":8,"text":"FAN HAONAN PORTFOLIO","textPreview":"FAN HAONAN PORTFOLIO","textChars":20,"textLines":1,"bbox":[64,660,330,20]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":8,"text":"VISUAL / AI / BRAND DESIGNER","textPreview":"VISUAL / AI / BRAND DESIGNER","textChars":28,"textLines":1,"bbox":[900,660,310,20]}
+{"kind":"textbox","id":"sh/rytsvu9k","slide":8,"text":"AI EDITING WORKFLOW","textPreview":"AI EDITING WORKFLOW","textChars":19,"textLines":1,"bbox":[64,58,480,26]}
+{"kind":"textbox","id":"sh/gfmlkjm1","slide":8,"text":"AI 产品图生成流程","textPreview":"AI 产品图生成流程","textChars":10,"textLines":1,"bbox":[64,92,520,64]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":8,"text":"把精修、洗图、文生背景、产品替换、融合与高清放大串成可复用流程，用于快速生成商业产品图。","textPreview":"把精修、洗图、文生背景、产品替换、融合与高清放大串成可复用流程，用于快速生成商业产品图。","textChars":44,"textLines":1,"bbox":[64,164,670,56]}
+{"kind":"shape","id":"sh/ylc7u54z","slide":8,"bbox":[64,270,160,86]}
+{"kind":"textbox","id":"sh/r65wjudg","slide":8,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[82,288,45,26]}
+{"kind":"textbox","id":"sh/vahoza1g","slide":8,"text":"产品精修","textPreview":"产品精修","textChars":4,"textLines":1,"bbox":[82,326,120,24]}
+{"kind":"shape","id":"sh/6tovahoz","slide":8,"bbox":[252,270,160,86]}
+{"kind":"textbox","id":"sh/dg7adsji","slide":8,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[270,288,45,26]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":8,"text":"主体抠图 / 洗图","textPreview":"主体抠图 / 洗图","textChars":9,"textLines":1,"bbox":[270,326,120,24]}
+{"kind":"shape","id":"sh/z25kb6xk","slide":8,"bbox":[440,270,160,86]}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":8,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[458,288,45,26]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":8,"text":"文生背景","textPreview":"文生背景","textChars":4,"textLines":1,"bbox":[458,326,120,24]}
+{"kind":"shape","id":"sh/onyd0z61","slide":8,"bbox":[628,270,160,86]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":8,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[646,288,45,26]}
+{"kind":"textbox","id":"sh/6dcbulwv","slide":8,"text":"产品替换与融合","textPreview":"产品替换与融合","textChars":7,"textLines":1,"bbox":[646,326,120,24]}
+{"kind":"shape","id":"sh/ahoza1gv","slide":8,"bbox":[816,270,160,86]}
+{"kind":"textbox","id":"sh/32lszqtc","slide":8,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[834,288,45,26]}
+{"kind":"textbox","id":"sh/sneloj2t","slide":8,"text":"高清放大","textPreview":"高清放大","textChars":4,"textLines":1,"bbox":[834,326,120,24]}
+{"kind":"shape","id":"sh/l87ed8ba","slide":8,"bbox":[1004,270,160,86]}
+{"kind":"textbox","id":"sh/at47y1kr","slide":8,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1022,288,45,26]}
+{"kind":"textbox","id":"sh/3ex0nuxc","slide":8,"text":"成片输出","textPreview":"成片输出","textChars":4,"textLines":1,"bbox":[1022,326,120,24]}
+{"kind":"shape","id":"sh/szqtcj6t","slide":8,"bbox":[64,404,274.5,420]}
+{"kind":"shape","id":"sh/ex0nuxc3","slide":8,"bbox":[356.5,404,274.5,420]}
+{"kind":"shape","id":"sh/tovahoza","slide":8,"bbox":[649,404,274.5,420]}
+{"kind":"shape","id":"sh/bi9s36hc","slide":8,"bbox":[941.5,404,274.5,420]}
+{"kind":"image","id":"im/6tovahoz","slide":8,"name":"","alt":"flow_scene","bbox":[64,404,274.5,420]}
+{"kind":"image","id":"im/o7qpg3ex","slide":8,"name":"","alt":"flow_workflow","bbox":[356.5,404,274.5,420]}
+{"kind":"image","id":"im/rmhk3q5o","slide":8,"name":"","alt":"flow_bg","bbox":[649,404,274.5,420]}
+{"kind":"image","id":"im/9s36hcrm","slide":8,"name":"","alt":"flow_upscale","bbox":[941.5,404,274.5,420]}
+{"kind":"notes","id":"nt/3pqyeu","slide":8,"text":""}
+{"kind":"slide","id":"sl/px58ue","slide":9,"title":"FAN HAONAN PORTFOLIO","textShapes":12}
+{"kind":"shape","id":"sh/bq1oryts","slide":9,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/4byhgn29","slide":9,"bbox":[0,628,1280,92]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":9,"text":"FAN HAONAN PORTFOLIO","textPreview":"FAN HAONAN PORTFOLIO","textChars":20,"textLines":1,"bbox":[64,660,330,20]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":9,"text":"VISUAL / AI / BRAND DESIGNER","textPreview":"VISUAL / AI / BRAND DESIGNER","textChars":28,"textLines":1,"bbox":[900,660,310,20]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":9,"text":"BEFORE / AFTER","textPreview":"BEFORE / AFTER","textChars":14,"textLines":1,"bbox":[64,58,480,26]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":9,"text":"编辑模型应用对比","textPreview":"编辑模型应用对比","textChars":8,"textLines":1,"bbox":[64,92,520,64]}
+{"kind":"shape","id":"sh/t83itgfm","slide":9,"bbox":[64,185,253,250]}
+{"kind":"shape","id":"sh/mp0bi9s3","slide":9,"bbox":[331,185,253,250]}
+{"kind":"textbox","id":"sh/uxc3ylc7","slide":9,"text":"Before","textPreview":"Before","textChars":6,"textLines":1,"bbox":[80,401,100,22]}
+{"kind":"textbox","id":"sh/1kre1w7m","slide":9,"text":"After","textPreview":"After","textChars":5,"textLines":1,"bbox":[347,401,100,22]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":9,"text":"商品场景生成","textPreview":"商品场景生成","textChars":6,"textLines":1,"bbox":[64,457,520,30]}
+{"kind":"textbox","id":"sh/j6tovaho","slide":9,"text":"把白底商品图放入完整花卉场景，重建光影、景深与广告构图。","textPreview":"把白底商品图放入完整花卉场景，重建光影、景深与广告构图。","textChars":28,"textLines":1,"bbox":[64,493,520,52]}
+{"kind":"shape","id":"sh/ulwval87","slide":9,"bbox":[664,185,253,250]}
+{"kind":"shape","id":"sh/1cfa9w3m","slide":9,"bbox":[931,185,253,250]}
+{"kind":"textbox","id":"sh/qh0fepkz","slide":9,"text":"Before","textPreview":"Before","textChars":6,"textLines":1,"bbox":[680,401,100,22]}
+{"kind":"textbox","id":"sh/i5sneloj","slide":9,"text":"After","textPreview":"After","textChars":5,"textLines":1,"bbox":[947,401,100,22]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":9,"text":"人物替换与姿态保持","textPreview":"人物替换与姿态保持","textChars":9,"textLines":1,"bbox":[664,457,520,30]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":9,"text":"保留产品和持握姿态，将主体从女性替换为男性并统一商业人像质感。","textPreview":"保留产品和持握姿态，将主体从女性替换为男性并统一商业人像质感。","textChars":31,"textLines":1,"bbox":[664,493,520,52]}
+{"kind":"image","id":"im/ih4byhgn","slide":9,"name":"","alt":"bag_before","bbox":[64,185,253,204]}
+{"kind":"image","id":"im/032lszqt","slide":9,"name":"","alt":"bag_after","bbox":[331,185,253,204]}
+{"kind":"image","id":"im/bulwval8","slide":9,"name":"","alt":"dryer_before","bbox":[664,185,253,204]}
+{"kind":"image","id":"im/0je9cvix","slide":9,"name":"","alt":"dryer_after","bbox":[931,185,253,204]}
+{"kind":"notes","id":"nt/px58ue","slide":9,"text":""}
+{"kind":"slide","id":"sl/krrnkz","slide":10,"title":"FAN HAONAN PORTFOLIO","textShapes":12}
+{"kind":"shape","id":"sh/mlkjm1cf","slide":10,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/xc3ylc7u","slide":10,"bbox":[0,628,1280,92]}
+{"kind":"textbox","id":"sh/4r65wjud","slide":10,"text":"FAN HAONAN PORTFOLIO","textPreview":"FAN HAONAN PORTFOLIO","textChars":20,"textLines":1,"bbox":[64,660,330,20]}
+{"kind":"textbox","id":"sh/fepkzupw","slide":10,"text":"VISUAL / AI / BRAND DESIGNER","textPreview":"VISUAL / AI / BRAND DESIGNER","textChars":28,"textLines":1,"bbox":[900,660,310,20]}
+{"kind":"textbox","id":"sh/mtwra5gb","slide":10,"text":"BEFORE / AFTER","textPreview":"BEFORE / AFTER","textChars":14,"textLines":1,"bbox":[64,58,480,26]}
+{"kind":"textbox","id":"sh/xkf6dcbu","slide":10,"text":"商业落地与影像化","textPreview":"商业落地与影像化","textChars":8,"textLines":1,"bbox":[64,92,520,64]}
+{"kind":"shape","id":"sh/4zidonyd","slide":10,"bbox":[64,185,253,250]}
+{"kind":"shape","id":"sh/fil0rqd4","slide":10,"bbox":[331,185,253,250]}
+{"kind":"textbox","id":"sh/pwb2hwfy","slide":10,"text":"Before","textPreview":"Before","textChars":6,"textLines":1,"bbox":[80,401,100,22]}
+{"kind":"textbox","id":"sh/i5sneloj","slide":10,"text":"After","textPreview":"After","textChars":5,"textLines":1,"bbox":[347,401,100,22]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":10,"text":"亚马逊 A+ 视觉落地","textPreview":"亚马逊 A+ 视觉落地","textChars":11,"textLines":1,"bbox":[64,457,520,30]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":10,"text":"从单个产品图出发，完成使用场景、卖点图标和横幅版式设计。","textPreview":"从单个产品图出发，完成使用场景、卖点图标和横幅版式设计。","textChars":28,"textLines":1,"bbox":[64,493,520,52]}
+{"kind":"shape","id":"sh/p4r65wju","slide":10,"bbox":[664,185,253,250]}
+{"kind":"shape","id":"sh/ed8v6psf","slide":10,"bbox":[931,185,253,250]}
+{"kind":"textbox","id":"sh/p8nqxs72","slide":10,"text":"Before","textPreview":"Before","textChars":6,"textLines":1,"bbox":[680,401,100,22]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":10,"text":"After","textPreview":"After","textChars":5,"textLines":1,"bbox":[947,401,100,22]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":10,"text":"品牌分镜与影像化","textPreview":"品牌分镜与影像化","textChars":8,"textLines":1,"bbox":[664,457,520,30]}
+{"kind":"textbox","id":"sh/val87ed8","slide":10,"text":"把静态产品图延展为品牌氛围分镜，形成可用于视频生成的视觉脚本。","textPreview":"把静态产品图延展为品牌氛围分镜，形成可用于视频生成的视觉脚本。","textChars":31,"textLines":1,"bbox":[664,493,520,52]}
+{"kind":"image","id":"im/b6xkf6dc","slide":10,"name":"","alt":"bottle_before","bbox":[64,185,253,204]}
+{"kind":"image","id":"im/32lszqtc","slide":10,"name":"","alt":"bottle_after","bbox":[331,185,253,204]}
+{"kind":"image","id":"im/szqtcj6t","slide":10,"name":"","alt":"lip_before","bbox":[664,185,253,204]}
+{"kind":"image","id":"im/3itgfmlk","slide":10,"name":"","alt":"lip_after","bbox":[931,185,253,204]}
+{"kind":"notes","id":"nt/krrnkz","slide":10,"text":""}
+{"kind":"slide","id":"sl/p4k9im","slide":11,"title":"FAN HAONAN PORTFOLIO","textShapes":16}
+{"kind":"shape","id":"sh/4byhgn29","slide":11,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/bq1oryts","slide":11,"bbox":[0,628,1280,92]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":11,"text":"FAN HAONAN PORTFOLIO","textPreview":"FAN HAONAN PORTFOLIO","textChars":20,"textLines":1,"bbox":[64,660,330,20]}
+{"kind":"textbox","id":"sh/t83itgfm","slide":11,"text":"VISUAL / AI / BRAND DESIGNER","textPreview":"VISUAL / AI / BRAND DESIGNER","textChars":28,"textLines":1,"bbox":[900,660,310,20]}
+{"kind":"textbox","id":"sh/4nap4r65","slide":11,"text":"STRENGTHS","textPreview":"STRENGTHS","textChars":9,"textLines":1,"bbox":[64,58,480,26]}
+{"kind":"textbox","id":"sh/b2hwfyxo","slide":11,"text":"个人优势","textPreview":"个人优势","textChars":4,"textLines":1,"bbox":[64,92,360,64]}
+{"kind":"shape","id":"sh/mhk3q5o7","slide":11,"bbox":[64,190,354,132]}
+{"kind":"textbox","id":"sh/tgfmlkjm","slide":11,"text":"视觉系统与审美把控","textPreview":"视觉系统与审美把控","textChars":9,"textLines":1,"bbox":[88,214,290,32]}
+{"kind":"textbox","id":"sh/4vmtwra5","slide":11,"text":"从品牌调性、商品卖点和传播场景出发，建立统一画面语言。","textPreview":"从品牌调性、商品卖点和传播场景出发，建立统一画面语言。","textChars":27,"textLines":1,"bbox":[88,258,292,48]}
+{"kind":"shape","id":"sh/i5sneloj","slide":11,"bbox":[450,190,354,132]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":11,"text":"AI 辅助创意生产","textPreview":"AI 辅助创意生产","textChars":9,"textLines":1,"bbox":[474,214,290,32]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":11,"text":"将 AIGC 接入概念探索、画面生成与效率提升。","textPreview":"将 AIGC 接入概念探索、画面生成与效率提升。","textChars":24,"textLines":1,"bbox":[474,258,292,48]}
+{"kind":"shape","id":"sh/pwb2hwfy","slide":11,"bbox":[836,190,354,132]}
+{"kind":"textbox","id":"sh/ed8v6psf","slide":11,"text":"扩图 / 重绘 / 替换","textPreview":"扩图 / 重绘 / 替换","textChars":12,"textLines":1,"bbox":[860,214,290,32]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":11,"text":"完成扩图、局部重绘、人物替换和背景生成等复杂编辑任务。","textPreview":"完成扩图、局部重绘、人物替换和背景生成等复杂编辑任务。","textChars":27,"textLines":1,"bbox":[860,258,292,48]}
+{"kind":"shape","id":"sh/wjudg7ad","slide":11,"bbox":[64,360,354,132]}
+{"kind":"textbox","id":"sh/p4r65wju","slide":11,"text":"电商详情与信息设计","textPreview":"电商详情与信息设计","textChars":9,"textLines":1,"bbox":[88,384,290,32]}
+{"kind":"textbox","id":"sh/ih4byhgn","slide":11,"text":"把复杂配置、卖点和消费理由转译成清晰商业页面。","textPreview":"把复杂配置、卖点和消费理由转译成清晰商业页面。","textChars":23,"textLines":1,"bbox":[88,428,292,48]}
+{"kind":"shape","id":"sh/72x4nap4","slide":11,"bbox":[450,360,354,132]}
+{"kind":"textbox","id":"sh/ji5snelo","slide":11,"text":"影像与动态视觉","textPreview":"影像与动态视觉","textChars":7,"textLines":1,"bbox":[474,384,290,32]}
+{"kind":"textbox","id":"sh/uxc3ylc7","slide":11,"text":"把静态视觉延展到视频背景、品牌氛围片和动态内容。","textPreview":"把静态视觉延展到视频背景、品牌氛围片和动态内容。","textChars":24,"textLines":1,"bbox":[474,428,292,48]}
+{"kind":"shape","id":"sh/1kre1w7m","slide":11,"bbox":[836,360,354,132]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":11,"text":"从概念到落地","textPreview":"从概念到落地","textChars":6,"textLines":1,"bbox":[860,384,290,32]}
+{"kind":"textbox","id":"sh/j6tovaho","slide":11,"text":"推进创意方向、素材制作、排版细化到最终交付。","textPreview":"推进创意方向、素材制作、排版细化到最终交付。","textChars":22,"textLines":1,"bbox":[860,428,292,48]}
+{"kind":"notes","id":"nt/p4k9im","slide":11,"text":""}
+{"kind":"slide","id":"sl/pxz8sn","slide":12,"title":"FAN HAONAN PORTFOLIO","textShapes":8}
+{"kind":"shape","id":"sh/zed8v6ps","slide":12,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/oza1gvy9","slide":12,"bbox":[0,628,1280,92]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":12,"text":"FAN HAONAN PORTFOLIO","textPreview":"FAN HAONAN PORTFOLIO","textChars":20,"textLines":1,"bbox":[64,660,330,20]}
+{"kind":"textbox","id":"sh/65wjudg7","slide":12,"text":"VISUAL / AI / BRAND DESIGNER","textPreview":"VISUAL / AI / BRAND DESIGNER","textChars":28,"textLines":1,"bbox":[900,660,310,20]}
+{"kind":"textbox","id":"sh/zqtcj6to","slide":12,"text":"CONTACT","textPreview":"CONTACT","textChars":7,"textLines":1,"bbox":[590,214,480,26]}
+{"kind":"textbox","id":"sh/obm58z25","slide":12,"text":"期待把下一次视觉表达，做得更准确，也更有力量。","textPreview":"期待把下一次视觉表达，做得更准确，也更有力量。","textChars":23,"textLines":1,"bbox":[170,250,940,120]}
+{"kind":"shape","id":"sh/hwfyxobm","slide":12,"bbox":[330,430,620,86]}
+{"kind":"textbox","id":"sh/a9w3m94f","slide":12,"text":"邮箱","textPreview":"邮箱","textChars":2,"textLines":1,"bbox":[370,452,80,22]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":12,"text":"3263651956@qq.com","textPreview":"3263651956@qq.com","textChars":17,"textLines":1,"bbox":[370,480,270,28]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":12,"text":"电话","textPreview":"电话","textChars":2,"textLines":1,"bbox":[690,452,80,22]}
+{"kind":"textbox","id":"sh/ed8v6psf","slide":12,"text":"13645517732","textPreview":"13645517732","textChars":11,"textLines":1,"bbox":[690,480,180,28]}
+{"kind":"notes","id":"nt/pxz8sn","slide":12,"text":""}
